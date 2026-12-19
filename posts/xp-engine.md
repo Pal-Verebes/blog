@@ -2,7 +2,9 @@
 
 ## Before you read
 
-Thank you for reading this blogpost. I value your time, therefore you won't find AI-generated text here.
+Thank you for reading this blogpost. 
+
+I value your time, therefore you won't find AI-generated text here.
 
 ## Some Anecdotes?
 
@@ -48,7 +50,7 @@ The last step is the refactor, and here the gate is not obvious. "Tests still gr
 
 So the refactor gate gets two conditions. Something must get better: compared to the previous commit some measure has to fall - complexity, duplication, the longest function. Not "no worse", strictly better.
 
-Can the agent change tests at all in this step? It can and maybe even should. Here is an approach that works: The agent declares its renames of the test specs as a map, then the engine applies that map to the old tests itself and compares - identical, or the step bounces. And any new test has to pass against the old code too, because a refactor changes no behaviour. Or even better: you skip all of this and you utilize contract based testing and run integration tests.
+Can the agent change tests at all in this step? It can and maybe even should. Here is an approach that works: The agent declares its renames of the test specs as a map, then the engine applies that map to the old tests itself and compares - identical, or the step bounces. And any new test has to pass against the old code too, because a refactor changes no behaviour. Or even better: you skip all of this and you utilize contract-based testing and run integration tests.
 
 Doing nothing fails. Changing behaviour fails. Weakening the specs fails. What is left is only the work.
 
