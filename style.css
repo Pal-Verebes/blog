@@ -196,12 +196,18 @@ ul.posts a:hover { color: var(--link-hover); text-decoration: underline; text-de
   }
   body:has(.toc) .toc li { margin-bottom: 0.7rem; }
 
-  /* Notes slide out into the left track; the prose keeps its full measure. */
+  /* Notes sit in the left track, level with the top of the section they belong
+     to. Taken out of the flow, not floated: in the source a note comes last in
+     its section, so that a narrow screen, which has no margin to put it in,
+     reads it after that section rather than before it. A note longer than its
+     own section runs on into the next one's margin, which is empty anyway. */
+  body:has(.toc) article section:has(blockquote) { position: relative; }
   body:has(.toc) article blockquote {
-    float: left;
-    clear: left;
+    position: absolute;
+    top: 0.5rem;
+    left: calc(-1 * (var(--notes) + var(--gutter)));
     width: var(--notes);
-    margin: 0.4rem 0 1.5rem calc(-1 * (var(--notes) + var(--gutter)));
+    margin: 0;
     padding-left: 0;
     padding-right: 1.25rem;
     border-left: 0;

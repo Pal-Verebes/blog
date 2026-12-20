@@ -14,14 +14,14 @@ Here we go:
 
 ![Diagram: the five Process Autonomy Levels as five rows. For each level it gives who decides what happens and when, and what stops a mistake. PAL 0 The Caveman, the workflow is you: you decide, and you are what stops a mistake. PAL 1 The Co-Op, the workflow is your guidance: you decide, and you stop mistakes by watching. PAL 2 The Overlord, the workflow is a suggestion: the skill decides, and an AI judge is what stops a mistake. PAL 3 Hookup culture, the workflow pushes back: the skill still decides, but the harness stops a mistake, one action at a time. PAL 4 True Autonomy, the workflow runs itself: the engine decides, and a gate stops a mistake, one step at a time.](img/pal.svg)
 
-> It is always easy to make fun of people who are Grognak - but remember: A Grognak will be the only person left who will be able to fix things once the global token limit is reached.
-
 ## PAL 0: The Caveman
 (AI denial - you are the workflow)
 
 Grognak big brained human! Grognak no need no AI. Grognak is workflow himself. AI only for agentic wizards trying to bewitch Grognak brain. True craft done by own hands only.
 
 Nuff said!
+
+> It is always easy to make fun of people who are Grognak - but remember: A Grognak will be the only person left who will be able to fix things once the global token limit is reached.
 
 
 ## PAL 1: The Co-Op

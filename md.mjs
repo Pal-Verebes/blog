@@ -41,6 +41,24 @@ function kindOf(line) {
   return "para";
 }
 
+// Each level-2 heading starts a section, so a margin note can belong to the
+// section it sits in: beside it in the margin on a wide screen, after it on a
+// narrow one, where there is no margin to put it in.
+function sectioned(blocks) {
+  const out = [];
+  let open = false;
+  for (const block of blocks) {
+    if (block.startsWith("<h2")) {
+      if (open) out.push("</section>");
+      out.push("<section>");
+      open = true;
+    }
+    out.push(block);
+  }
+  if (open) out.push("</section>");
+  return out;
+}
+
 export function render(md, sizes = {}) {
   const out = [];
   const open = { para: [], quote: [], list: [] };
@@ -65,7 +83,7 @@ export function render(md, sizes = {}) {
     if (kind === "list") open.list.push(line.slice(2));
   }
   ["para", "quote", "list"].forEach(flush);
-  return out.join("\n");
+  return sectioned(out).join("\n");
 }
 
 export function sections(md) {
